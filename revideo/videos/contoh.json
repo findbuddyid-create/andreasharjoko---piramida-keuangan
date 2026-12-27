@@ -1,0 +1,11 @@
+{
+  "hook": "Gaji naik, tapi tabungan tetap segitu?",
+  "subhook": "Mungkin urutannya yang kebalik.",
+  "levels": [
+    {"title": "Cashflow", "desc": "Rapikan pemasukan dan pengeluaran"},
+    {"title": "Manajemen Risiko", "desc": "Dana darurat dan proteksi"},
+    {"title": "Wealth Building", "desc": "Investasi rutin tiap bulan"}
+  ],
+  "ctaTitle": "Kamu ada di level mana?",
+  "cta": "Komen PIRAMIDA"
+}

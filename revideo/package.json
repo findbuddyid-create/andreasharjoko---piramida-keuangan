@@ -1,0 +1,23 @@
+{
+  "name": "piramida-keuangan-revideo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "render": "node render.mjs",
+    "preview": "revideo editor --projectFile ./src/project.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@revideo/2d": "^0.11.0",
+    "@revideo/cli": "^0.11.0",
+    "@revideo/core": "^0.11.0",
+    "@revideo/ffmpeg": "^0.11.0",
+    "@revideo/renderer": "^0.11.0",
+    "@revideo/ui": "^0.11.0",
+    "@revideo/vite-plugin": "^0.11.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
