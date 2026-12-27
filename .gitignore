@@ -3,3 +3,5 @@ out/
 *.mp4
 *.webm
 __pycache__/
+tools/
+.env*

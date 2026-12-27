@@ -4,7 +4,9 @@
   "description": "Tool video untuk konten Piramida Keuangan (Remotion, HyperFrames)",
   "scripts": {
     "remotion": "remotion",
-    "hyperframes": "hyperframes"
+    "hyperframes": "hyperframes",
+    "studio:setup": "bash scripts/setup-open-generative-ai.sh",
+    "studio": "bash scripts/start-open-generative-ai.sh"
   },
   "repository": {
     "type": "git",
