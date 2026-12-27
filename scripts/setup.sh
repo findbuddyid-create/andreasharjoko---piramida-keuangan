@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Pasang ulang semua tool video: Remotion, HyperFrames, Revideo, FFmpeg, Whisper, yt-dlp.
+# Pasang ulang semua tool video: Remotion, HyperFrames, Revideo, rea-video, FFmpeg, Whisper, yt-dlp.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -10,6 +10,7 @@ fi
 npm install
 (cd revideo && npm install)
 pip install --break-system-packages -r requirements.txt
+scripts/setup-rea-video.sh
 
 ffmpeg -version | head -1
 npx hyperframes --version
