@@ -5,3 +5,8 @@ out/
 __pycache__/
 tools/
 .env*
+studio/**/hasil*/
+studio/konten/*/*
+!studio/konten/*/naskah.md
+!studio/konten/*/adegan.json
+!studio/konten/*/waktu.json

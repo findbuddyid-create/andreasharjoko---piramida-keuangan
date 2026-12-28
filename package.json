@@ -6,7 +6,8 @@
     "remotion": "remotion",
     "hyperframes": "hyperframes",
     "studio:setup": "bash scripts/setup-open-generative-ai.sh",
-    "studio": "bash scripts/start-open-generative-ai.sh"
+    "studio": "bash scripts/start-open-generative-ai.sh",
+    "tim": "node studio/tim.mjs"
   },
   "repository": {
     "type": "git",
@@ -21,6 +22,7 @@
   "homepage": "https://github.com/findbuddyid-create/andreasharjoko---piramida-keuangan#readme",
   "private": true,
   "dependencies": {
+    "@fontsource/plus-jakarta-sans": "^6.0.1",
     "@remotion/cli": "^4.0.539",
     "hyperframes": "^0.8.217",
     "react": "^19.3.1",

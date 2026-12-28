@@ -1,0 +1,12 @@
+{
+  "gaya": "manusia-bola",
+  "akun": "@andreasharjoko",
+  "adegan": [
+    {"narasi": "Gaji naik, tapi kok uangnya tetap habis?", "teks": "Gaji naik, kok tetap habis?", "warna": "ungu", "visual": {"jenis": "karakter", "emosi": "bingung", "aksi": "diam", "benda": ["dompet"]}},
+    {"narasi": "Bisa jadi kamu membangun dari atas, sebelum fondasinya kuat.", "teks": "Fondasinya belum kuat", "warna": "ungu", "visual": {"jenis": "piramida", "goyah": true}},
+    {"narasi": "Mulai dari level satu, cashflow.", "teks": "Level 1: Cashflow", "warna": "teal", "visual": {"jenis": "piramida", "sorot": 1, "aksi": "melambai"}},
+    {"narasi": "Misalnya pemasukan sepuluh juta, jaga pengeluaran rutin maksimal tujuh juta.", "teks": "Contoh batas pengeluaran", "warna": "teal", "visual": {"jenis": "grafik", "akhiran": " jt", "data": [{"label": "Pemasukan", "nilai": 10}, {"label": "Pengeluaran", "nilai": 7}, {"label": "Surplus", "nilai": 3}]}},
+    {"narasi": "Lalu siapkan dana darurat enam bulan pengeluaran.", "teks": "Level 2: Dana darurat", "warna": "amber", "visual": {"jenis": "angka", "nilai": 6, "akhiran": " bulan", "label": "pengeluaran rutin", "emosi": "senang"}},
+    {"narasi": "Setelah itu, baru fokus menumbuhkan aset bareng keluarga.", "teks": "Baru tumbuhkan aset", "warna": "ungu", "visual": {"jenis": "karakter", "jumlah": 3, "emosi": "senang", "aksi": "lompat", "benda": ["koin", "rumah", "payung"]}}
+  ]
+}
