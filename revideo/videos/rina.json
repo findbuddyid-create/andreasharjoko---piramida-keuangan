@@ -1,0 +1,26 @@
+{
+  "template": "rina",
+  "lines": [
+    {"text": "Gaji Rina|udah naik|tiga kali.", "durasi": 2.6},
+    {"text": "Tapi tabungannya?|Tetap segitu.", "durasi": 2.8},
+    {"text": "Bukan karena|dia boros.", "durasi": 2.0},
+    {"text": "Ada satu kesalahan|yang jarang|disadari.", "durasi": 3.0},
+    {"text": "Begitu gajinya naik,|Rina langsung|investasi.", "durasi": 3.2},
+    {"text": "Dana darurat?|Nanti aja.", "durasi": 2.4},
+    {"text": "Uangnya|lari ke mana?|Nggak pernah dicatat.", "durasi": 3.0},
+    {"text": "Terus|motornya rusak.", "durasi": 2.0},
+    {"text": "Ibunya masuk|rumah sakit.", "durasi": 2.2},
+    {"text": "Investasinya|terpaksa dijual.", "durasi": 2.6},
+    {"text": "Balik lagi|ke nol.", "durasi": 2.0},
+    {"text": "Kesalahannya|di mana?", "durasi": 2.0},
+    {"text": "Urutannya|kebalik.", "durasi": 2.4},
+    {"text": "Harusnya mulai|dari bawah.", "durasi": 2.2},
+    {"text": "Satu, cashflow.|Catat uang masuk|dan keluar.", "durasi": 3.6},
+    {"text": "Dua, manajemen risiko.|Dana darurat|dan proteksi.", "durasi": 3.8},
+    {"text": "Baru yang ketiga,|wealth building.|Investasi rutin.", "durasi": 3.8},
+    {"text": "Pas darurat|datang lagi,", "durasi": 2.0},
+    {"text": "piramidanya|tetap berdiri.", "durasi": 2.4},
+    {"text": "Kamu sendiri|ada di level mana?", "durasi": 2.4},
+    {"text": "Komen PIRAMIDA|buat cek level kamu.", "durasi": 3.2}
+  ]
+}

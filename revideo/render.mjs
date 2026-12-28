@@ -10,7 +10,7 @@ const video = JSON.parse(readFileSync(input, 'utf8'));
 const cloudChrome = '/opt/pw-browsers/chromium';
 
 const file = await renderVideo({
-  projectFile: './src/project.ts',
+  projectFile: `./src/${video.template ?? 'project'}.ts`,
   variables: {video},
   settings: {
     outFile: `${basename(input, '.json')}.mp4`,
